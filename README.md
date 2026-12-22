@@ -329,19 +329,19 @@ BCEL upgrade to 6.5.0
 
 ## Download
 
-[ckjm package - .jar](https://github.com/mjureczko/CKJM-extended/releases/download/v2.10/ckjm_ext.jar)
+[ckjm package - .jar](https://github.com/mjureczko/CKJM-extended/releases/download/v2.12/ckjm_ext.jar)
 
 Maven:
 ```xml
         <dependency>
             <groupId>gr.spinellis.ckjm</groupId>
             <artifactId>ckjm_ext</artifactId>
-            <version>2.11</version>
+            <version>2.12</version>
             <type>jar</type>
         </dependency>
 ```
 
 Gradle:
 ```
-implementation 'gr.spinellis.ckjm:ckjm_ext:2.11'
+implementation 'gr.spinellis.ckjm:ckjm_ext:2.12'
 ```
